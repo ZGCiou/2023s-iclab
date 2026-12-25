@@ -1,0 +1,13 @@
+.DS_Store
+*.log
+*.vcd
+*.fsdb
+*.vvp
+build/
+# Foundry / EDA data must never be committed
+*.db
+*.lib
+*.lef
+*.vclef
+*.sdf
+*.gds
